@@ -1,0 +1,6 @@
+{
+  "name": "PulseX - AI Election Intelligence",
+  "description": "A futuristic election intelligence platform combining real-time sentiment analysis, predictive modeling, and AI-driven voter insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Analytics", "Interactive Mapping", "Real-time Pulse Tracking"]
+}
